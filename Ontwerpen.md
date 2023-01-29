@@ -1,0 +1,1 @@
+In de ontwerpfase heb ik nagedacht over wat er moest gebeuren elke keer dat ergens op geklikt werd. Aangezien het een vrij simpele interactie was heb ik het niet meer uitgeschetst. Na aantekeningen gemaakt te hebben over welke informatie te zien moest zijn tijdens elke fase en een beetje na te denken over hoe al die informatie getoont moest worden ben ik meteen gaan bouwen.
