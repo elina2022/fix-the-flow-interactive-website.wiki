@@ -1,1 +1,1 @@
-f
+Tijdens het analyseren van deze opdracht heb ik nagedacht over de interactie die ik wilde toepassen. Uiteraard moest het mogelijk zijn om een werkplek te reserveren om mijn website dus ik heb ervoor gekozen dat uit te werken.
